@@ -11,6 +11,7 @@ for n in range(350):
     calc_fib(n)
 n = open('input.txt').readline()
 n = int(n)
+
 print(calc_fib(n))
 end_time = time.time()
 final =end_time-start_time
